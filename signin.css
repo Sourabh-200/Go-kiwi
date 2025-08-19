@@ -1,0 +1,163 @@
+*{
+margin:0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Sora", sans-serif;
+}
+
+.flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body{
+    height: 100vh;
+    width:100vw ;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+padding-right: 130px;
+
+    video{
+
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        position: absolute;
+        top:0;
+        left: 0;
+        z-index: -1;
+    
+    }
+
+   
+     #upperbox{
+        height: 228.113px;
+        width: 509.6px;
+      backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    background-color: rgba(255, 255, 255, 0.801);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.125);
+        border-radius: 20px 20px 0 0;
+        display: flex;
+       flex-direction: column;
+       align-items: center;
+       justify-content: space-evenly;
+       padding-top: 20px;
+       p{
+        font-size: 20px;
+        letter-spacing: normal;
+        font-weight: 500;
+        line-height: 27.8px;
+       }
+    img{
+        height: 45px;
+    }
+        .payment{
+            height: 18.875px;
+            width: 450px;
+            display: flex;
+            justify-content: space-evenly;
+            img{
+        height: 90%;
+       }
+       #yesbank{
+        height: 13px;
+       }
+        }
+       
+    }
+
+    #lowerbox{
+        height: 377.575px;
+        width: 509.6px;
+     backdrop-filter: blur(16px) saturate(180%);
+     -webkit-backdrop-filter: blur(16px) saturate(180%);
+    background-color: rgba(255, 255, 255, 0.881);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.125);
+        border-radius: 0 0 20px 20px;
+
+        .signup{
+height: 50%;
+width: 100%;
+flex-direction: column;
+justify-content: end;
+gap: 20px;
+padding-bottom: 31px;
+p{
+    font-size: 16px;
+    letter-spacing: 1px;
+    line-height: 24px;
+}
+.mobile{
+  
+ border: none;
+    background-color: transparent;
+    justify-content: start;
+    .mob{
+      height: 46px;
+    width: 407.675px;
+    border: 2px solid #BAE689;
+    background-color: #fff;
+    outline: none;
+     border-radius: 14px;
+        font-size: 16px;
+        list-style: 24px;
+        letter-spacing: normal;
+        padding-left: 30px;
+        }
+}
+.mobile input::placeholder{
+    color: #CAD4BF;
+}
+        }
+
+        .otp{
+
+height: 50%;
+width: 100%;
+flex-direction: column;
+justify-content: end;
+gap: 30px;
+padding-bottom: 25px;
+p{
+    font-size: 12px;
+}
+a{
+    color: #2168CD;
+}
+button{
+    height: 60px;
+    width: 407.675px;
+    border-radius:30px ;
+    background-color: #BBBDB9;
+    border: none;
+    font-size: 20px;
+    font-weight: 500;
+     
+}
+        }
+    }
+   
+    .chat{
+        height: 45px;
+        width: 65px;
+        background-color:#81D829 ;
+        border-radius: 50px;
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        border: none;
+color: #fff;
+font-size: 25px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, .1)
+    }
+
+    .chat:hover{
+background-color: #fff;
+color: #81D829;
+    }
+}
